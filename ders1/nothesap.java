@@ -16,7 +16,7 @@ public class nothesap {
     System.out.println("tam not : " + tamnot);  
     }
    /*
-    * kod burada bitiyor
+    * kod burada bitimıyor
     */
     
 }
